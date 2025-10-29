@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>  cruds</title>
+        <link rel="stylesheet" href="crud.css">
+
+    
+    </head>
+    <body>
+        
+        <div class="cruds">
+            <div class="head">
+                <h2>crud</h2>
+                <p> prouduct managment system</p>
+            </div>
+            <div class="inputs">
+                <input placeholder="text" type="text" id="title">
+                <div class="price">
+                    <input onkeyup="gettotal()" placeholder="price" type="number" id="price">
+                    <input onkeyup="gettotal()" placeholder="taxes" type="number" id="taxes">
+                    <input onkeyup="gettotal()" placeholder="ads" type="number" id="ads">
+                    <input onkeyup="gettotal()" placeholder="discount" type="number" id="discount">
+                    <small id="total" > </small>
+                </div>
+                <input placeholder="count" type="number" id="count">
+                <input placeholder="catagory" type="text" id="catagory">
+                <button id="submits"> create</button>
+            </div>
+            <div class="outputs">
+                <div class="search">
+                    <input onkeyup="searchdata(this.value)"  type="text" id="searchtext" placeholder="search">
+                    <div class="btnsearch">
+                        <button onclick="getsearchmode(this.id)" id="searchtitle">search by title</button>
+                        <button onclick="getsearchmode(this.id)" id="searchcatagory">search by catagory</button>
+                    </div>
+
+                </div>
+                <div id="deleteall">
+                    <button id="deleteall">delete all</button>
+                </div>
+                <table>
+                    <tr>
+                        <th>id</th>
+                        <th>title</th>
+                        <th>price</th>
+                        <th>taxes</th>
+                        <th>ads</th>
+                        <th>discount</th>
+                        <th>total</th>
+                        <th>catagory</th>
+                        <th>update</th>
+                        <th>delete</th>
+                    </tr>
+                    <tbody id="tbody">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <script src="crud.js"> </script>
+    </body>
+    </html>
